@@ -1,2 +1,44 @@
-# DarkLight
-Free macOS menu bar app to switch between light and dark mode and keep your Mac and display awake. Universal 2 · macOS 13+
+<p align="center"><img src="assets/icon.png" width="112" alt="해와 달을 담은 DarkLight 앱 아이콘"></p>
+<h1 align="center">DarkLight</h1>
+<p align="center">메뉴 막대에서 더블 클릭으로 화면 모드를 바꾸고, 필요할 때 Mac과 화면을 깨어 있게 유지하세요.</p>
+<p align="center"><b>v1.1.4</b> · macOS 13 이상 · Intel &amp; Apple Silicon · 한국어 UI · Apple 공증 완료</p>
+<p align="center">한국어 · <a href="README.en.md">English</a></p>
+
+<p align="center"><a href="https://github.com/virgo2/DarkLight/releases/download/v1.1.4/DarkLight-1.1.4-Universal.zip"><strong>DarkLight 1.1.4 무료 다운로드</strong></a></p>
+
+<p align="center"><img src="assets/menu.png" width="624" alt="왼쪽은 라이트 모드, 오른쪽은 잠자기 방지가 켜진 다크 모드. 달 오른쪽 아래 점이 활성 상태를 나타냅니다."></p>
+
+## 다운로드와 설치
+
+1. 이 저장소의 **Releases → v1.1.4 → Assets**에서 **`DarkLight-1.1.4-Universal.zip`**을 받습니다.
+2. 압축을 풀고 `DarkLight.app`을 **응용 프로그램** 폴더로 옮깁니다. 업데이트라면 먼저 기존 앱의 메뉴에서 **앱 종료**를 누릅니다.
+3. 앱을 열면 메뉴 막대에 해 또는 달이 나타납니다. Dock 아이콘이나 별도 창은 표시되지 않습니다.
+
+## 사용법
+
+| 동작 | 결과 |
+| --- | --- |
+| 왼쪽 더블 클릭 | 라이트 모드와 다크 모드 전환 |
+| 왼쪽 한 번 클릭 | 더블 클릭 판정 시간이 지난 뒤 메뉴 열기 |
+| 오른쪽 클릭 또는 Control + 클릭 | 대기 없이 메뉴 열기 |
+| 잠자기·화면꺼짐 방지 | 사용하지 않는 동안 Mac과 화면이 자동으로 잠드는 것을 방지 |
+| 로그인 시 시작 | 이 Mac에 로그인할 때 자동 실행 |
+| 메뉴에서 앱 종료 또는 ⌘Q | 잠자기 방지 요청을 해제하고 종료 |
+
+해는 라이트 모드, 달은 다크 모드입니다. macOS가 화면 모드를 바꾸면 아이콘도 따라 바뀝니다. **오른쪽 아래 점**은 잠자기 방지가 켜져 있다는 뜻입니다. 화면 모드와 잠자기 방지는 서로 독립적으로 작동합니다.
+
+잠자기 방지는 발표나 긴 문서를 읽을 때 유용합니다. 켜 두면 배터리 소모가 늘 수 있으며 다음 실행에도 마지막 선택을 기억합니다. Apple 메뉴에서 직접 선택한 잠자기나 덮개를 닫았을 때의 동작은 차단하지 않습니다. 자동 밝기나 화면 잠금 정책도 변경하지 않습니다.
+
+## 문제가 생기면
+
+- **화면 모드가 바뀌지 않나요?** 자동화 요청이 표시됐다면 시스템 설정 → 개인정보 보호 및 보안 → 자동화에서 DarkLight의 System Events 권한을 확인하세요.
+- **자동 실행이 안 되나요?** 응용 프로그램 폴더에서 실행한 뒤 시스템 설정 → 일반 → 로그인 항목에서 허용 여부를 확인하세요.
+- **메뉴가 늦게 열리나요?** 왼쪽 클릭은 Mac의 더블 클릭 속도 설정을 따릅니다. 바로 열려면 오른쪽 클릭하세요.
+
+화면 전환에는 macOS의 비공개 SkyLight 기능을 사용하며 해당 함수를 찾지 못하면 System Events를 사용합니다. macOS 업데이트에 따라 전환이나 자동 모드 유지 동작이 달라질 수 있습니다.
+
+삭제하려면 **로그인 시 시작**을 끄고 **앱 종료**를 누른 뒤 응용 프로그램 폴더에서 DarkLight를 휴지통으로 옮기세요.
+
+[변경 이력](CHANGELOG.md) · [개인정보 처리 안내](PRIVACY.md) · [배포본 확인과 보안 제보](SECURITY.md)
+
+DarkLight는 무료로 사용할 수 있습니다. 이 저장소에는 사용 안내와 앱 배포본을 제공하며, 앱 소스 코드는 공개하지 않습니다.
